@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Plus, Loader2 } from 'lucide-react';
 import { Property, PropertyFilters } from '../../types/property';
 import { propertyService } from '../../services/propertyService';

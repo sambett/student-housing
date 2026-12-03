@@ -1,4 +1,3 @@
-import React from 'react';
 import PropertyList from './pages/PropertyList/PropertyList';
 import Layout from './components/Layout/Layout';
 

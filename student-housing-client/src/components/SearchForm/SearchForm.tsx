@@ -4,7 +4,7 @@ import { PropertyFilters } from '../../types/property';
 
 interface SearchFormProps {
   filters: PropertyFilters;
-  setFilters: (filters: PropertyFilters) => void;
+  setFilters: React.Dispatch<React.SetStateAction<PropertyFilters>>;
   onSearch: () => void;
 }
 
